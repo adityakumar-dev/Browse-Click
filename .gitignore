@@ -1,0 +1,9 @@
+dist
+node_modules
+.github
+.vscode
+.idea
+.DS_Store
+*.log
+*.tmp
+*.bak
